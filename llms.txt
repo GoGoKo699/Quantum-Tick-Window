@@ -1,0 +1,26 @@
+# A quantum clock with a target window
+
+Can a clock with an uncertain initial state place its first tick where it is needed?
+
+The spectrum of the no-click evolution limits the total detection probability. The
+initial rank also limits how much probability can fit in a short window. A static emitter
+realizes a space of Fourier modes with a common decay envelope. Choosing concentrated
+combinations places the initial mixture inside that window as efficiently as the two
+constraints permit.
+
+The generator is time independent. The rate budget bounds the trace of the monitoring
+effect. Hidden noise must be unital. There is no separate Hamiltonian bandwidth cap or
+mid-run feedback.
+
+- [Overview and result](README.md)
+- [Assumptions and example](science/README.md)
+- [Why two distinct probability bounds apply](science/survival.md)
+- [Constructing the monitored port and the initial subspace](science/emission.md)
+- [Thirty questions, dependencies and background reading](learning/README.md)
+- [Prior work and comparisons](references/README.md)
+- [Bibliographic entries](references/bibliography.bib)
+- [Reproduction and numerical tolerances](verification/README.md)
+- [Executable checks](verification/check.py)
+
+Compare first-click probabilities from a matrix exponential and from integrals of the
+emitted waves.
